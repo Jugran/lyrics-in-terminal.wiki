@@ -1,0 +1,25 @@
+You can view Keybindings within application from Help Page
+
+### Default Keybindings
+
+| Action              | Keybinding    											|
+|:-------------------:|:-------------------------------------------------------:|
+| Scroll Up           | <kbd>Up Arrow \| ↑</kbd> / <kbd>Mouse wheel Up</kbd> 	|
+| Scroll Down         | <kbd>Down Arrow \| ↓</kbd>/ <kbd> Mouse wheel Down</kbd>|
+| Scroll Up (5 steps) | <kbd>Left Arrow \| ← </kbd> 							|
+| Scroll Down (5 steps)| <kbd>Right Arrow \| →</kbd>  							|
+| Align Text Right         | <kbd>l</kbd>  |
+| Align Text Center        | <kbd>k</kbd>  |
+| Align Text Left          | <kbd>j</kbd>  |
+| Update Lyrics<br>(from Azlyrics)    | <kbd>r</kbd>  |
+| Update Lyrics<br>(from Google)    | <kbd>R</kbd>  |
+| Delete lyrics file 		| <kbd>d</kbd> |
+| Show Help page        | <kbd>h</kbd> |
+| Quit Program        | <kbd>q</kbd>  |
+
+- Update Lyrics: Deletes local cached lyrics and fetches lyrics from the internet.
+- Delete Lyrics: Deletes local lyrics text file from ```~/.cache/lyrics/{trackname}```
+
+### Changing Keybindings
+Keybindings can be configured in configuration file.
+ 
