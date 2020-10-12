@@ -11,3 +11,7 @@ Almost all of the mpris specification compliant media players are supported, inc
 #### [Usage](https://github.com/Jugran/lyrics-in-terminal/wiki/Usage)
 #### [Keybindings](https://github.com/Jugran/lyrics-in-terminal/wiki/Keybindings)
 #### [Configuration File](https://github.com/Jugran/lyrics-in-terminal/wiki/Configuration-File)
+
+## Tips
+* Changing default player in [config file](https://github.com/Jugran/lyrics-in-terminal/wiki/Configuration-File#changing-default-player) 
+* View Help page by pressing <kbd>h</kbd>
