@@ -13,12 +13,14 @@ You can view Keybindings within application from Help Page <kbd>h</kbd>
 | Align Text Left          | <kbd>j</kbd>  |
 | Update Lyrics<br>(from Azlyrics)    | <kbd>r</kbd>  |
 | Update Lyrics<br>(from Google)    | <kbd>R</kbd>  |
+| Edit lyrics file		| <kbd>e</kbd> |
 | Delete lyrics file 		| <kbd>d</kbd> |
 | Show Help page        | <kbd>h</kbd> |
 | Quit Program        | <kbd>q</kbd>  |
 
 - Update Lyrics: Deletes local cached lyrics and fetches lyrics from the internet.
-- Delete Lyrics: Deletes local lyrics text file from ```~/.cache/lyrics/{trackname}```
+- Delete Lyrics: Deletes local lyrics text file from `~/.cache/lyrics/{trackname}`
+- Edit lyrics: Opens lyrics file in editor set in `$EDITOR` or nano by default
 
 ### Changing Keybindings
 Keybindings can be configured in configuration file.
