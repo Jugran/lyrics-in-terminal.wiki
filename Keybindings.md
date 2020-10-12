@@ -1,4 +1,4 @@
-You can view Keybindings within application from Help Page
+You can view Keybindings within application from Help Page <kbd>h</kbd>
 
 ### Default Keybindings
 
