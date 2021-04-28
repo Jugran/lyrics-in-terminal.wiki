@@ -15,14 +15,14 @@ You can view Keybindings within application from Help Page <kbd>h</kbd>
 | Update Lyrics<br>(from Google)    | <kbd>R</kbd>  |
 | Edit lyrics file		| <kbd>e</kbd> |
 | Delete lyrics file 		| <kbd>d</kbd> |
-| Autodetect Toggle 		| <kbd>a</kbd> |
+| Autoswitch Toggle 		| <kbd>a</kbd> |
 | Show Help page        | <kbd>h</kbd> |
 | Quit Program        | <kbd>q</kbd>  |
 
 - Update Lyrics: Deletes local cached lyrics and fetches lyrics from the internet.
 - Delete Lyrics: Deletes local lyrics text file from `~/.cache/lyrics/{trackname}`
 - Edit lyrics: Opens lyrics file in editor set in `$EDITOR` or nano by default
-- Autodetect Toggle: Toggles player auto detect feature.
+- Autoswitch Toggle: Toggles player auto detect feature.
 
 ### Changing Keybindings
 Keybindings can be configured in configuration file.
