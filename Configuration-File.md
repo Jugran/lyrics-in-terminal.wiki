@@ -20,8 +20,8 @@ player=spotify
 source=google
 alignment=left
 interval=1500
-autodetect=on
-# autodetect can be set to on/off, true/false, yes/no
+autoswitch=on
+# autoswitch can be set to on/off, true/false, yes/no
 
 [BINDINGS]
 #scroll
