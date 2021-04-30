@@ -21,7 +21,7 @@ source=google
 alignment=left
 interval=1500
 autoswitch=on
-# autoswitch can be set to on/off, true/false, yes/no
+# autoswitch can be set to on/off
 
 [BINDINGS]
 #scroll
@@ -40,14 +40,16 @@ left=j
 center=k
 right=l
 
+autoswitchtoggle = a
+edit = e
+
 delete=d
 help=h
 quit=q
 ```
 
 ### Changing default player
-Change player name in config file
-```sh
-vim ~/.config/lyrics-in-terminal/lyrics.cfg
-```
-Change `player=spotify` to your favorite player
+If you choose to show lyrics from one player only then set autoswitch to `off` and
+change player name in config file.
+
+Change `player=<player_name>` to your favorite player
