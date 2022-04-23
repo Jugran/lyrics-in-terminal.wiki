@@ -23,6 +23,11 @@ interval=1500
 autoswitch=on
 # autoswitch can be set to on/off
 
+# mpd config
+mpd_host=127.0.0.1
+mpd_port=6600
+mpd_pass= <mpd server password here>
+
 [BINDINGS]
 #scroll
 up=arrow_up
