@@ -16,3 +16,5 @@ Almost all of the mpris specification compliant media players are supported, inc
 ## Tips
 * Changing default player in [config file](https://github.com/Jugran/lyrics-in-terminal/wiki/Configuration-File#changing-default-player) 
 * View Help page by pressing <kbd>h</kbd>
+* Read up the article on this application in Linux Magazine by Christoph Langner [here](https://www.linux-magazine.com/Issues/2021/246/Waxing-Lyrical) 
+(This was written for an older version, and a lot of new features have been added since then)
