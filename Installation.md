@@ -32,7 +32,7 @@ cd lyrics-in-terminal
 pip install . --user
 ```
 ### From AUR 
-On Archlinux, an [AUR](https://aur.archlinux.org/packages/lyrics-in-terminal/) package is made available and maintained by @Herbort11.
+On Archlinux, an [AUR](https://aur.archlinux.org/packages/lyrics-in-terminal/) package is made available and maintained by [@Herbort11](https://aur.archlinux.org/account/Herbort11).
 ```sh
 yay -S lyrics-in-terminal 
 ```
