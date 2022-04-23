@@ -6,6 +6,7 @@ Almost all of the mpris specification compliant media players are supported, inc
 * VLC Media player
 * Rhythmbox
 * Audacious
+* Music Player Daemon - MPD (support added by [@M1ndo](https://github.com/M1ndo))
 
 #### [Installation](https://github.com/Jugran/lyrics-in-terminal/wiki/Installation)
 #### [Usage](https://github.com/Jugran/lyrics-in-terminal/wiki/Usage)
