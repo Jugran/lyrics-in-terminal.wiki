@@ -12,6 +12,10 @@
 ```sh
 pip install lyrics-in-terminal
 ```
+**Install with MPD support**
+```sh
+pip install lyrics-in-terminal[mpd]
+```
 > If pip install fails, then try installing python-dbus package from your distribution's repository first.
 
 ### From Source
