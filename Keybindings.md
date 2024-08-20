@@ -28,5 +28,5 @@ You can view Keybindings within application from Help Page <kbd>h</kbd>
 - Autoswitch Toggle: Toggles player auto detect feature.
 
 ### Changing Keybindings
-Keybindings can be configured in configuration file.
+Keybindings can be configured in configuration file located in `~/.config/lyrics/lyrics.cfg`
  
