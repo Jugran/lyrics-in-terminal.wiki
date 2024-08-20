@@ -16,6 +16,9 @@ You can view Keybindings within application from Help Page <kbd>h</kbd>
 | Edit lyrics file		| <kbd>e</kbd> |
 | Delete lyrics file 		| <kbd>d</kbd> |
 | Autoswitch Toggle 		| <kbd>a</kbd> |
+| Search Lyrics 		| <kbd>/</kbd> |
+| Search Next		| <kbd>n</kbd> |
+| Search Previous		| <kbd>p</kbd> |
 | Show Help page        | <kbd>h</kbd> |
 | Quit Program        | <kbd>q</kbd>  |
 
