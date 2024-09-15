@@ -11,8 +11,9 @@ You can view Keybindings within application from Help Page <kbd>h</kbd>
 | Align Text Right         | <kbd>l</kbd>  |
 | Align Text Center        | <kbd>k</kbd>  |
 | Align Text Left          | <kbd>j</kbd>  |
-| Update Lyrics<br>(from Azlyrics)    | <kbd>r</kbd>  |
-| Update Lyrics<br>(from Google)    | <kbd>R</kbd>  |
+| Cycle Lyrics Source<br>| <kbd>c</kbd>  |
+| Update Lyrics<br>(from Azlyrics) (decrecated since v1.7.0)    | <kbd>r</kbd>  |
+| Update Lyrics<br>(from Google)  (decrecated since v1.7.0)  | <kbd>R</kbd>  |
 | Edit lyrics file		| <kbd>e</kbd> |
 | Delete lyrics file 		| <kbd>d</kbd> |
 | Autoswitch Toggle 		| <kbd>a</kbd> |
