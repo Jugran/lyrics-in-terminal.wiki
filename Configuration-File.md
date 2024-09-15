@@ -37,8 +37,11 @@ step-down=arrow_right
 step-size=5
 
 #source switch key
+# deprecated since v1.7.0 in favor of cycle source
 google=R
 azLyrics=r
+
+cycle-source=c
 
 #text alignment
 left=j
