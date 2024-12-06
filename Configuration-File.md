@@ -48,8 +48,12 @@ left=j
 center=k
 right=l
 
-autoswitchtoggle = a
-edit = e
+autoswitchtoggle=a
+edit=e
+
+find=/
+find-next=n
+find-prev=p
 
 delete=d
 help=h
